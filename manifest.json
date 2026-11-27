@@ -1,0 +1,18 @@
+{
+  "name": "JointNexa — Joint Support Capsules",
+  "short_name": "JointNexa",
+  "description": "JointNexa is a joint support capsule, two a day with a meal. What's in it in plain English, every price, and the 60-day money-back promise.",
+  "lang": "en-US",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "id": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fdfcfa",
+  "theme_color": "#05485a",
+  "categories": ["health", "lifestyle", "shopping"],
+  "icons": [
+    { "src": "/images/favicon.png", "sizes": "any", "type": "image/png", "purpose": "any" }
+  ]
+}

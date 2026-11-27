@@ -1,0 +1,45 @@
+# JointNexa
+
+> JointNexa is a joint support supplement in plant-based capsules. You take two a day, before a meal, with a glass of water. A bottle holds sixty capsules, which lasts a month. Every ingredient has its amount printed on the label rather than being grouped under one total. Packs cost $158, $207 or $294, and every pack comes with sixty days to ask for your money back. The label warns that the product contains crustacean shellfish (crayfish).
+
+This page is written in plain English for a general reader rather than for someone comfortable with a Supplement Facts panel. Each of the eight ingredients is listed with its amount and a one-sentence explanation of what the thing actually is — boswellia is tree resin also known as frankincense, bromelain is an enzyme from pineapple stems, and so on — with no claims attached to any of them. The shellfish warning gets a section of its own, because it is the most important line on the label and the easiest to scroll past. Prices were read from the official site on 27 November 2026, and the per-bottle costs and discount percentages were worked out again here on a calculator rather than copied; all of them matched. Order links carry an affiliate tag: the commission comes out of the seller's margin and does not change what the buyer pays. Nothing on the page is scored, starred or ranked, and the markup contains no rating object.
+
+## What it is and what's in it
+
+- [What JointNexa actually is](https://jointnexa-co.vercel.app/#whatitis): A capsule you swallow, two a day with a meal. Plant-based shell. Eight ingredients: four your body already uses around its joints, four from plants.
+- [Everything in it, in plain words](https://jointnexa-co.vercel.app/#whatsinit): Glucosamine 1000 mg, boswellia 133.3 mg, chondroitin 100 mg, turmeric 100 mg, then quercetin, methionine, MSM and bromelain at 16.7 mg each, plus the cellulose capsule and a little rice flour.
+- [Why the label matters](https://jointnexa-co.vercel.app/#nohiding): Many supplements group ingredients under one combined number, so you cannot tell what you are getting. This one prints a figure beside every ingredient.
+- [How to take it](https://jointnexa-co.vercel.app/#howtouse): Two capsules once a day before a meal with water. Not split across morning and evening, and not more than two.
+- [The shellfish warning](https://jointnexa-co.vercel.app/#shellfish): The label says the product contains crustacean shellfish (crayfish). That is in the capsules, not just the factory, because glucosamine and chondroitin are usually made from shells.
+
+## What it costs
+
+- [What JointNexa costs](https://jointnexa-co.vercel.app/#cost): $158 for two bottles, $207 for three, $294 for six, against crossed-out prices of $358, $537 and $1074. That is $79, $69 and $49 a bottle, and all three multiply back correctly.
+- [The free guides](https://jointnexa-co.vercel.app/#extras): Three ebooks worth a stated $113 in total, included with the three- and six-bottle packs only. The values are the seller's own figures.
+- [Delivery](https://jointnexa-co.vercel.app/#shipping): Free US postage on three and six bottles, added at checkout on two. Sent within one to two working days, arrives in five to seven, tracking emailed.
+- [The money-back promise](https://jointnexa-co.vercel.app/#promise): Sixty days on every pack, handled by BuyGoods through their order lookup rather than by the brand.
+- [Four things to do when ordering](https://jointnexa-co.vercel.app/#buying): Remember the postage when comparing packs, read the page that appears after you pay because a repeat-delivery offer may come up, check the safety seal, and set a reminder for day fifty.
+
+## Honest answers
+
+- [Does it work?](https://jointnexa-co.vercel.app/#doesitwork): The NIH says it is still uncertain whether glucosamine and chondroitin help with knee osteoarthritis, and that expert evaluations have reached conflicting conclusions. A 2018 pooling of 29 studies found pain reduced by either taken separately, but not by the two together. On turmeric the NIH says the initial evidence is positive but higher-quality evidence is needed. The Arthritis Foundation calls the research mixed but says they are safe to try. Nobody has tested this exact eight-ingredient combination, and the seller admits that.
+- [Three free things that help more](https://jointnexa-co.vercel.app/#freestuff): The CDC recommends thirty minutes of moderate activity a day, notes that a modest 5% weight loss can help reduce pain and disability, and points to low-cost self-management workshops nationwide.
+- [When to ask a doctor first](https://jointnexa-co.vercel.app/#askyourdoctor): If you take a blood thinner, have diabetes, react to shellfish, have glaucoma, are pregnant or breastfeeding, are under 18, or take any medicine regularly.
+- [Is it right for you?](https://jointnexa-co.vercel.app/#isitforyou): Suits people who want to know what they are swallowing, want a simple once-a-day routine, already do the free things, and will give it two months. Not for anyone who reacts to shellfish.
+
+## Reference
+
+- [Getting help](https://jointnexa-co.vercel.app/#gethelp): Order questions and refunds go through BuyGoods; product questions through the official site's contact form. The distributor is JointNexa, 9169 W State St #1137, Garden City, Idaho 83714. No phone number is published.
+- [Questions people ask](https://jointnexa-co.vercel.app/#yourquestions): Ten answers taken from the label, the seller's FAQ or the organisations cited, matching the FAQPage structured data word for word.
+- [At a glance](https://jointnexa-co.vercel.app/#quickfacts): Ten lines covering what it is, the bottle, the dose, the ingredients, the allergy warning, the label claims, the price, delivery, the money-back promise and who should check first.
+- [How this page was put together](https://jointnexa-co.vercel.app/#howweknow): Product facts copied from the official site, prices recalculated, outside claims linked where they appear, and the affiliate arrangement stated.
+
+## Sources cited
+
+- [NIH on glucosamine and chondroitin](https://www.nccih.nih.gov/health/chondroitin): It is still uncertain whether they are helpful for knee osteoarthritis symptoms; expert evaluations have reached conflicting conclusions; no major safety problems identified in large studies; linked to increased bleeding risk in people taking warfarin; glucosamine may raise blood glucose in some people.
+- [NIH on turmeric](https://www.nccih.nih.gov/health/turmeric): The initial evidence is positive and higher-quality evidence is needed; highly bioavailable curcumin formulations may harm the liver; turmeric supplements may be unsafe during pregnancy.
+- [Arthritis Foundation on glucosamine and chondroitin](https://www.arthritis.org/health-wellness/treatment/complementary-therapies/supplements-and-vitamins/glucosamine-chondroitin-osteoarthritis-pain): Research is mixed on whether these supplements help but they are safe to try; no serious side effects reported in studies; it can take weeks for effectiveness to fully manifest; check with your doctor and pharmacist first.
+- [CDC on managing arthritis](https://www.cdc.gov/arthritis/about/key-messages.htm): People with arthritis should undertake 30 minutes of moderate physical activity; physical activity decreases pain, improves function and delays disability; a modest weight loss of 5% can help reduce pain and disability.
+- [FDA on dietary supplements](https://www.fda.gov/consumers/consumer-updates/fda-101-dietary-supplements): The agency does not have the authority to approve dietary supplements for safety and effectiveness before they are sold.
+- [FTC health products compliance guidance](https://www.ftc.gov/system/files/ftc_gov/pdf/Health-Products-Compliance-Guidance.pdf): Testimonials reporting results more dramatic than users can generally expect are likely to be deceptive; randomized controlled human clinical testing is the standard for a health claim.
+- [Official JointNexa site](https://jointnexa.com/): The source of the ingredient list and amounts, the allergy warning, the instructions, every price, the free guides and the money-back terms quoted here.
